@@ -1,0 +1,5 @@
+# No Python dependencies required
+# This project uses only Python standard library (subprocess)
+#
+# External requirement: Ollama must be installed
+# Install Ollama: https://ollama.ai
